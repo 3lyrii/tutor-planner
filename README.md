@@ -1,0 +1,18 @@
+# Tutor Planner (MVP)
+
+Run (needs Node.js 18+):
+
+    npm install
+    npm run dev
+
+Open the address Vite prints.
+
+## Choices made for the PRD's open questions
+- Price is a fixed amount for the whole lesson, including group lessons.
+- A series repeats until the end date, or for 26 weeks.
+- Edits apply to one lesson, or to it and later scheduled ones (time, price, students; dates stay).
+- Only completed lessons count as earned. Cancelled and skipped are reported separately.
+
+## Not production ready
+Data and accounts live in the browser's localStorage. Login only separates users on the screen and is NOT security
+(FR-10, NFR-01 need a server). Don't enter real student data. No automated tests or backups.

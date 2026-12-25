@@ -1,0 +1,24 @@
+:root{--ink:#1c2f6b;--paper:#fff;--rule:#c9d8f0;--margin:#d6455d;font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 1rem;border-bottom:3px double var(--margin)}
+main{max-width:64rem;margin:auto;padding:1rem}.auth{max-width:22rem}
+.title,.actions,nav,.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:end}.title{justify-content:space-between;align-items:center}
+.actions{margin:.75rem 0}
+button,input,select{font:inherit;padding:.5rem .7rem;border-radius:4px;border:1px solid var(--ink)}
+button{background:var(--ink);color:#fff;cursor:pointer}
+nav button,.alt,.student,.lessons button,.chip{background:var(--paper);color:var(--ink)}
+button[aria-current=true]{background:var(--ink);color:#fff}
+.link{background:none;border:0;color:var(--ink);text-decoration:underline;padding:.25rem}
+label{display:grid;gap:.2rem;margin:.5rem 0}.check{display:inline-flex;margin-right:.7rem}
+fieldset{border:1px solid var(--rule)}[role=alert]{color:#a3182f}
+.lessons{list-style:none;padding:0;border-left:2px solid var(--margin)}
+.lessons button{display:flex;gap:1rem;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);border-radius:0}
+.lessons span{flex:1}small{display:block;opacity:.75}
+.completed{font-weight:600}.cancelled,.skipped{text-decoration:line-through;opacity:.6}
+.scroll{overflow-x:auto}.grid{display:grid;grid-template-columns:repeat(7,minmax(6.5rem,1fr));border-top:1px solid var(--rule)}
+.grid>div{min-height:6rem;border:solid var(--rule);border-width:0 1px 1px 0;padding:.25rem}.dim{opacity:.45}
+.chip{display:block;width:100%;margin:.2rem 0;font-size:.8rem;padding:.2rem;text-align:left}
+.student{display:block;width:100%;text-align:left;margin:.3rem 0}
+dl{display:flex;flex-wrap:wrap;gap:2rem}dd{margin:0;font-size:1.6rem}
+.overlay{position:fixed;inset:0;background:#1c2f6b88;display:grid;place-items:center;padding:1rem}
+.overlay section{background:var(--paper);padding:1rem;width:min(34rem,100%);max-height:90vh;overflow:auto;border-radius:6px}
